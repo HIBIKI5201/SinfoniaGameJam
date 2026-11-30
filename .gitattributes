@@ -1,0 +1,14 @@
+# シェルスクリプトは bash が CRLF を読めないため、どの OS でチェックアウトしても LF にする。
+*.sh text eol=lf
+*.command text eol=lf
+
+# バッチファイルは CRLF でないと cmd が正しく読めないことがある。
+*.bat text eol=crlf
+
+# バイナリは改行を変換しない。
+*.pdf binary
+*.png binary
+*.jpg binary
+*.xlsx binary
+*.pptx binary
+*.exe binary

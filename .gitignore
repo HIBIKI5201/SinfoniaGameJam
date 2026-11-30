@@ -1,0 +1,20 @@
+# 運営リポジトリのルートに効くものだけを書く。Unity プロジェクトの生成物は SinfoniaGameJam_Unity/.gitignore に書く。
+
+# 提出物の確認などで手元に置くファイル（Google Drive で管理するので Git には入れない）
+/Submissions/
+*.zip
+
+# ログ
+*.log
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# Claude Code のローカル設定（各自の環境のもの）
+.claude/settings.local.json
+
+# OS が作るファイル
+.DS_Store
+Thumbs.db
