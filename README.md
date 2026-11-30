@@ -33,7 +33,7 @@ SinfoniaGameJam/                 運営用（このリポジトリ）
    └─ Assets/ Packages/ ...      Unity プロジェクト
 ```
 
-参加者には、`SinfoniaGameJam_Unity` をテンプレートにして **チームごとのリポジトリ** を作って配ります（手順は [運営チェックリスト](Docs/OperationChecklist.md#github)）。
+各チームの代表が `SinfoniaGameJam_Unity` を **フォーク** して、チームのリポジトリにします（手順と注意は [運営チェックリスト](Docs/OperationChecklist.md#github)）。
 運営用のこのリポジトリは参加者に配りません。
 
 ## セットアップ（運営メンバー）
@@ -51,7 +51,10 @@ git clone --recurse-submodules https://github.com/HIBIKI5201/SinfoniaGameJam.git
 2. このリポジトリで `SinfoniaGameJam_Unity` の参照（サブモジュールのコミット）を更新してコミットし、push する。
 
 サブモジュールを先に push してください。逆にすると、GitHub 上に無いコミットを参照してしまいます。
-チームのリポジトリを作った後にテンプレートを直しても、チームのリポジトリには反映されません。配る前に直し終えてください。
+
+チームがフォークした後にテンプレートを直した場合、チームのリポジトリには自動では反映されません。
+各チームに、GitHub のリポジトリページの「Sync fork」で取り込むよう Discord で案内してください。
+チームが同じファイルを編集していると衝突するので、ジャム中の変更は最小限にします。
 
 ## 開発環境について
 
@@ -65,3 +68,4 @@ git clone --recurse-submodules https://github.com/HIBIKI5201/SinfoniaGameJam.git
 | PR・Issue テンプレート | 項目を減らした簡易版 |
 | UniTask・LitMotion などの外部ライブラリ | 入れない（Unity Registry のパッケージだけ。初期設定でつまずかないため） |
 | feature → master → develop のブランチ運用 | `feature/作業名` → `main` だけ |
+| 1つのリポジトリで開発 | チームごとにテンプレートをフォークして開発 |
