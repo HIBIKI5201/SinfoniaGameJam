@@ -82,6 +82,7 @@
   - レンダーパイプライン：Universal Render Pipeline
   - 入力システム：Input System
   - ビルドプロファイル：Windows exe
+  - フレームワーク：Symphony Framework（導入・初期設定済み）
 
   アセットはUnity Asset Storeの無料アセット（期間限定クーポンによる無料入手は含まない）のみ
 

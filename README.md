@@ -66,6 +66,6 @@ git clone --recurse-submodules https://github.com/HIBIKI5201/SinfoniaGameJam.git
 | `AGENTS.md` / `CLAUDE.md` で AI エージェントのルールを共有 | 同じ形。「コーディングと資料作成だけ」のジャムのルールを書く |
 | Unity CLI + `com.unity.pipeline` でエージェントが Unity を操作 | 同じ（`com.unity.pipeline` を最初から入れている） |
 | PR・Issue テンプレート | 項目を減らした簡易版 |
-| UniTask・LitMotion などの外部ライブラリ | 入れない（Unity Registry のパッケージだけ。初期設定でつまずかないため） |
+| UniTask・LitMotion などの外部ライブラリ | Symphony Framework のみ導入・初期設定済み。その他の外部ライブラリは入れない（Unity Registry のパッケージだけ。初期設定でつまずかないため） |
 | feature → master → develop のブランチ運用 | `feature/作業名` → `main` だけ |
 | 1つのリポジトリで開発 | チームごとにテンプレートをフォークして開発 |
