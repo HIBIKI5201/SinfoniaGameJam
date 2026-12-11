@@ -1,0 +1,12 @@
+{
+  "title": "Sinfonia Game Jam 向け Symphony Framework 入門（厳選6機能＋管理画面）",
+  "description": "Unity経験6か月前後の参加者向けに、Sinfonia Game Jam テンプレート導入済みの Symphony Framework (v7.0.0) から即使える6機能（Inspector属性 / AutoEnumGenerator / Sonority / Debug HUD / Partitura / Manuscript）と管理画面 Symphony Administrator の見方を約12分で丁寧に解説します。\n\n詳しいAPI仕様やコピペ用コードは公式ドキュメント（Ctrl+K検索対応）をご覧ください。\nhttps://hibiki5201.github.io/SymphonyFramework/\n\nVOICEVOX:冥鳴ひまり",
+  "tags": [
+    "Unity",
+    "C#",
+    "Symphony Framework",
+    "Sinfonia Game Jam",
+    "Unity入門"
+  ],
+  "privacy": "unlisted"
+}
