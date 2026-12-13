@@ -213,7 +213,7 @@ function Invoke-TeamInvite {
         $checkInv = Invoke-Gh -Arguments @('api', "repos/$repo/invitations?per_page=100")
         if ($checkInv.ExitCode -eq 0 -and -not [string]::IsNullOrWhiteSpace($checkInv.Output)) {
             $invObjs = @($checkInv.Output | ConvertFrom-Json)
-            $pending = @($invObjs | Where-Object { $_.invitee.login -and $_.invitee.login.Equals($login, [System.StringComparison]::OrdinalIgnoreCase) })
+            $pending = @($invObjs | Where-Object { $_.invitee.login -and ($_.invitee.login -ieq $login) })
             if ($pending.Count -gt 0) {
                 Write-Ok "招待送信済み（承認待ち） ($repo : $login)"
                 continue
